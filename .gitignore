@@ -1,0 +1,21 @@
+# Build outputs
+Prvi
+Drugi
+Treci
+Cetvrti
+Peti
+*.o
+*.out
+*.exe
+
+# Runtime files
+status.txt
+obrada.txt
+
+# Editor / IDE files
+.vs/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
